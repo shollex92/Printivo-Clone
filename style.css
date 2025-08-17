@@ -1,0 +1,756 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+#main-div {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 20px;
+    background-color: #f7f6f4;
+}
+
+#first-anchor {
+    font-size: 12.9px;
+    font-weight: 600;
+    color: #506683;
+    padding: 0px 50px 0px 0px;
+    text-decoration: none;
+}
+
+#need-help {
+    font-size: 12.9px;
+    font-weight: 600;
+    color: #506683;;
+    text-decoration: none;
+    position: relative;
+    left: 60px;
+}
+
+#second-anchor {
+    font-size: 12.9px;
+    font-weight: 600;
+    color: #1da1f2;;
+    text-decoration: none;
+    position: relative;
+    left: 60px;
+}
+
+#or {
+    position: relative;
+    left: 60px;
+}
+
+#img1 {
+    position: relative;
+    left: 60px;
+    cursor: pointer;
+}
+
+#nigeria {
+    border: 1px solid #cacfd5;
+    padding: 8px 15px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+#naija {
+    font-size: 12.9px;
+    font-weight: 600;
+    color: #506683;
+    padding: 0px 0px 0px 8px;
+}
+
+#parent-div {
+    width: 100%;
+    height: 510px;
+    background-color: #ece8d9;
+}
+
+#child-div {
+    display: flex;
+    justify-content: space-around;
+    /* position: sticky;
+    bottom: 50px; */
+}
+
+#logo {
+    position: relative;
+    left: -7px;
+}
+
+#nav-list {
+    list-style: none;
+    display: inline;
+    padding-left: 18px;
+    position: relative;
+    left: 55px;
+}
+
+#list-anchor {
+    text-decoration: none;
+    font-size: 14.5px;
+    font-weight: 600;
+    color: #4b6382;
+}
+
+#signin{
+    border: none;
+    color: #d77f81;
+    font-size: 14.5px;
+    font-weight: 600;
+    position: relative;
+    left: -35px;
+    word-spacing: 2px;
+}
+
+#create-account {
+    text-decoration: none;
+    font-size: 14.5px;
+    font-weight: 600;
+    color: #4b6382;
+    position: relative;
+    left: -15px;
+}
+
+#cart {
+    position: relative;
+    left: 8px;
+}
+
+
+#quality {
+    font-size: 67.5px;
+    font-weight: 400;
+    color: #384a62;
+    font-family: "DM Serif Display", serif;
+    padding-left: 90px;
+}
+
+#shipped {
+    font-size: 24px;
+    font-weight: 400;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #708095;
+    padding-left: 90px;
+}
+
+#label {
+    font-size: 16px;
+    font-weight: 700;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #384a62;
+    padding-left: 90px;
+    padding-bottom: 8px;
+}
+
+#search {
+    border: none;
+    border-radius: 4px;
+    width: 630px;
+    padding: 30px 20px;
+    position: relative;
+    left: 90px;
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: 1px;
+}
+
+#hand {
+    width: 435px;
+    position: relative;
+    left: 1005px;
+    top: -240px;
+}
+
+/* Nav Styling ends here */
+
+
+#container_div {
+    margin: 0px 85px;
+}
+
+#popular-div {
+    display: flex;
+    justify-content: space-around;
+    padding-top: 30px;
+    padding-bottom: 10px;
+}
+
+#popular-h3 {
+    font-size: 30px;
+    font-family: "DM Serif Display", serif;
+    color: #384A62;
+    position: relative;
+    right: 222px;
+}
+
+#all-products {
+    text-decoration: none;
+    font-size: 16px;
+    font-family: sf pro, sans-serif;
+    color: #D77F81;
+    font-weight: 600;
+    position: relative;
+    left: 222px;
+    letter-spacing: 0.5px;
+}
+
+
+/* Card styling  */
+
+#card-collections {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 25px;
+}
+
+#card-items {
+    width: 295px;
+    height: 420px;
+    border: 0.5px solid #d4d4d4;
+    box-shadow: 2px 2px 10px whitesmoke;
+}
+
+#card-image1 {
+    height: 55%;
+    width: 100%;
+}
+
+/* #card-image1:hover {
+    zoom: 1;
+} */
+
+
+
+#card-h3 {
+    color: #384A62;
+    font-size: 16px;
+    font-weight: 700;
+    font-family: sf pro, sans-serif;
+    margin: 20px 15px 15px 15px;
+}
+
+#card-p {
+    color: #708095;
+    font-size: 12.8px;
+    font-weight: 700;
+    font-family: sf pro, sans-serif;
+    margin: 15px 15px 15px 15px;
+}
+
+#card-h3-2 {
+    color: #384A62;
+    font-size: 20px;
+    font-weight: 700;
+    font-family: sf pro, sans-serif;
+    margin: 15px 15px 30px 15px;
+    letter-spacing: 1.2px;
+}
+
+#h3-span {
+    color: #708095;
+    font-size: 14.4px;
+    font-weight: 700;
+    font-family: sf pro, sans-serif;
+    margin-left: 5px;
+}
+
+#card-a {
+    text-decoration: none;
+    background-color: #D77F81;
+    padding: 10px 15px;
+    margin-left: 15px;
+    border-radius: 3px;
+}
+
+#a-span {
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: 1.2px;
+}
+
+/* popular categories styling */
+
+#categories-div {
+    margin: 60px 85px 120px 85px;
+}
+
+#cate-div {
+    display: flex;
+    justify-content: space-around;
+    padding-top: 30px;
+    padding-bottom: 18px;
+}
+
+#popular-h3 {
+    font-size: 30px;
+    font-family: "DM Serif Display", serif;
+    color: #384A62;
+    position: relative;
+    right: 218px;
+}
+
+#categories-a {
+    text-decoration: none;
+    font-size: 16px;
+    font-family: sf pro, sans-serif;
+    color: #D77F81;
+    font-weight: 600;
+    position: relative;
+    left: 210px;
+    letter-spacing: 0.5px;
+}
+
+#categories-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 25px;
+}
+
+/* Here is my section styling */
+
+#first-section {
+    margin: 85px 85px;
+}
+
+#sectionDiv1{
+    font-size: 30px;
+    font-weight: 400;
+    font-family: "DM Serif Display", serif;
+    color: #384A62;
+    padding-bottom: 10px;
+}
+
+#sectionDiv2 {
+    font-size: 20px;
+    font-weight: 600;
+    font-family: sf pro, sans-serif;
+    color: #506683;
+    padding-right: 620px;
+    padding-bottom: 40px;
+    letter-spacing: 0.5px;
+}
+
+#second-section {
+    background-color: RGB(237, 246, 253);
+    height: 370px;
+}
+
+#whatCustomerSay {
+    font-size: 30px;
+    font-family: "DM Serif Display", serif;
+    font-weight: 400;
+    color: #384A62;
+    margin: 85px 0px 20px 85px;
+    padding-top: 65px;
+}
+
+#twitter {
+    display: flex;
+    justify-content: space-around;
+    margin: 0px 85px;
+}
+
+#twitter-div1 {
+    background-color: RGB(255, 255, 255);
+    height: 180px;
+    width: 400px;
+    border: 1px solid #e6e6e6;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-around;
+    position: relative;
+    right: 10px;
+}
+
+#twitterImage {
+    margin: 20px 20px 0px 20px;
+    border: 0.5px solid #d4d4d4;
+    width: 30px; /* Adjust as needed */
+    height: 30px; /* Adjust as needed */
+    border-radius: 50%;
+    background-color: #ffffff; /* Example background color */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+#aminaDiv {
+    color: #384A62;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: sf pro, sans-serif;
+    margin: 20px 0px;
+}
+
+#aminaDiv2 {
+    color: #384A62;
+    font-size: 15px;
+    font-family: sf pro, sans-serif;
+    padding-right: 20px;
+}
+
+#twitterA {
+    color: #1DA1F2;
+    margin-left: 5px;
+    text-decoration: none;
+}
+
+#twitter-div2 {
+    background-color: RGB(255, 255, 255);
+    height: 180px;
+    width: 400px;
+    border: 1px solid #e6e6e6;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-around;
+    position: relative;
+    right: 1px;
+}
+
+#oluwatosinDiv {
+    color: #384A62;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: sf pro, sans-serif;
+    margin: 20px 0px;
+}
+
+#oluwatosinDiv2 {
+    color: #384A62;
+    font-size: 15px;
+    font-family: sf pro, sans-serif;
+    padding-right: 20px;
+}
+
+#twitter-div3 {
+    background-color: RGB(255, 255, 255);
+    height: 180px;
+    width: 400px;
+    border: 1px solid #e6e6e6;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-around;
+    position: relative;
+    left: 8px;
+}
+
+#tosinDiv {
+    color: #384A62;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: sf pro, sans-serif;
+    margin: 20px 0px;
+}
+
+#tosinDiv2 {
+    color: #384A62;
+    font-size: 15px;
+    font-family: sf pro, sans-serif;
+    padding-right: 20px;
+}
+
+#printivo_handle {
+    color: #1DA1F2;
+    text-decoration: none;
+}
+
+
+/* Counting on us styling */
+
+#counting-section {
+    height: 370px;
+    margin: 0px 85px;
+}
+
+#countOnUs {
+    color: #384A62;
+    font-size: 30px;
+    font-weight: 400;
+    font-family: "DM Serif Display", serif;
+    padding-top: 100px;
+    padding-bottom: 12px;
+}
+
+#countingParentDiv {
+    display: flex;
+    justify-content: space-around;
+}
+
+#countingHeader {
+    color: #384A62;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: sf pro, sans-serif;
+    padding-bottom: 5px;
+}
+
+#countImg1 {
+    position: relative;
+    bottom: 10px;
+}
+
+#countingChildDiv1 {
+    position: relative;
+    left: 10px;
+}
+
+#countingBody1 {
+    color: #677F9E;
+    font-size: 15.5px;
+    font-weight: 400;
+    font-family: sf pro, sans-serif;
+    padding-right: 120px;
+}
+
+#countImg2 {
+    position: relative;
+    bottom: 10px;
+    left: 40px;
+}
+
+#countingChildDiv2 {
+    position: relative;
+    left: 50px;
+}
+
+#countingBody2 {
+    color: #677F9E;
+    font-size: 15.5px;
+    font-weight: 400;
+    font-family: sf pro, sans-serif;
+    padding-right: 100px;
+}
+
+#countImg3 {
+    position: relative;
+    bottom: 10px;
+    left: 60px;
+}
+
+#countingChildDiv3 {
+    position: relative;
+    left: 70px;
+}
+
+#countingBody3 {
+    color: #677F9E;
+    font-size: 15.5px;
+    font-weight: 400;
+    font-family: sf pro, sans-serif;
+    padding-right: 130px;
+    letter-spacing: 0.5px;
+}
+
+
+/* Amazing styling  */
+
+#amazingSection {
+    background-color: #F7F6F4;
+    height: 310px;
+}
+
+#amazingParent {
+    margin: 0px 85px;
+}
+
+#amazingDiv {
+    color: #384A62;
+    font-size: 30px;
+    font-weight: 400;
+    font-family: "DM Serif Display", serif;
+    padding-top: 92px;
+}
+
+#amazingChild {
+    display: flex;
+    justify-content: space-around;
+}
+
+#crunchDiv {
+    position: relative;
+    left: -45px;
+}
+
+#forbesDiv {
+    position: relative;
+    right: 80px;
+}
+
+#pointDiv {
+    position: relative;
+    right: 60px;
+}
+
+#cabalDiv {
+    position: relative;
+    right: 37px;
+}
+
+#cnnDiv {
+    position: relative;
+    right: 15px;
+}
+
+#amazingA {
+    color: #384A62;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+
+/* Footer styling  */
+
+#footerDiv {
+    background-color: #384A62;
+    height: 416px;
+}
+
+#footerParentDiv {
+    margin: 0px 85px;
+    display: flex;
+    justify-content: space-around;
+}
+
+#printivoDiv {
+    margin-top: 70px;
+    position: relative;
+    right: 72px;
+}
+
+#printivoh4 {
+    color: #ECE8D9;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: sf pro, sans-serif;
+    padding-bottom: 10px;
+}
+
+#printivoList {
+    list-style: none;
+    padding-bottom: 2.5px;
+}
+
+#printivoA {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: sf pro, sans-serif;
+}
+
+
+#helpDiv {
+    margin-top: 70px;
+    position: relative;
+    right: 25px;
+}
+
+#helph4 {
+    color: #ECE8D9;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: sf pro, sans-serif;
+    padding-bottom: 10px;
+}
+
+#helpList {
+    list-style: none;
+    padding-bottom: 2.5px;
+}
+
+#helpA {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: sf pro, sans-serif;
+}
+
+
+
+
+#makeMoneyDiv {
+    margin-top: 70px;
+    position: relative;
+    right: 39px;
+}
+
+#makemoneyh4 {
+    color: #ECE8D9;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: sf pro, sans-serif;
+    padding-bottom: 10px;
+}
+
+#makeMoneyList {
+    list-style: none;
+    padding-bottom: 2.5px;
+}
+
+#makeMoneyA {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: sf pro, sans-serif;
+}
+
+
+#followUsDiv {
+    margin-top: 70px;
+    position: relative;
+    right: 70px;
+}
+
+#followush4 {
+    color: #ECE8D9;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: sf pro, sans-serif;
+    padding-bottom: 10px;
+}
+
+#acceptedh4 {
+    color: #ECE8D9;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: sf pro, sans-serif;
+    margin-top: 35px;
+    margin-bottom: 15px;
+}
+
+#acceptedImg {
+    width: 170px;
+}
+
+#deliveryh4 {
+    color: #ECE8D9;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: sf pro, sans-serif;
+    margin-top: 35px;
+    margin-bottom: 15px;
+}
+
+#deliveryImg {
+    width: 170px;
+}
+
+#copyrightDiv {
+    background-color: #CBCAC8;
+    height: 88px;
+}
+
+#copyrightChildDiv {
+    position: relative;
+    top: 30px;
+    text-align: center;
+    font-size: 17px;
+    font-weight: 200;
+}
